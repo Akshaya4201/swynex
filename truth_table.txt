@@ -1,0 +1,29 @@
+VLSI DIGITAL CONTROLLER - TRUTH TABLE
+
+Inputs:
+Reset, Enable, Input_A, Input_B
+
+Output:
+Y
+
+Reset  Enable  A  B  |  Y
+-------------------------
+  0      0     0  0  |  0
+  0      0     0  1  |  0
+  0      0     1  0  |  0
+  0      0     1  1  |  0
+  0      1     0  0  |  0
+  0      1     0  1  |  0
+  0      1     1  0  |  0
+  0      1     1  1  |  1
+  1      0     0  0  |  0
+  1      0     0  1  |  0
+  1      0     1  0  |  0
+  1      0     1  1  |  0
+  1      1     0  0  |  0
+  1      1     0  1  |  0
+  1      1     1  0  |  0
+  1      1     1  1  |  0
+
+Boolean Expression:
+Y = NOT Reset AND Enable AND A AND B

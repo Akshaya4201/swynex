@@ -1,0 +1,29 @@
+CLOCK AND RESET ASSUMPTIONS
+
+1. Clock:
+- The controller uses a clock signal.
+- The logic is checked at the active clock edge.
+- Assume a rising-edge triggered design.
+
+2. Reset:
+- Reset is active HIGH.
+- Reset = 1 means the controller is reset.
+- Reset = 0 means normal operation.
+- During reset, output Y = 0.
+
+3. Enable:
+- Enable = 1 allows the logic to work.
+- Enable = 0 disables the output.
+
+4. Output:
+- Output Y becomes 1 only when:
+  Reset = 0
+  Enable = 1
+  Input_A = 1
+  Input_B = 1
+
+- In all other cases, Y = 0.
+
+5. Note:
+- These are assumptions for the fictional
+  practice project.

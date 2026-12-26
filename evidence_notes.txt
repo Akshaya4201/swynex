@@ -1,0 +1,8 @@
+VLSI TASK 01 - EVIDENCE
+
+1. validation_16_tests.png
+   Screenshot showing all 16 test cases passed.
+
+2. edge_case_validation.png
+   Screenshot showing normal, missing input,
+   and invalid input tests.
